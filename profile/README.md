@@ -1,8 +1,6 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/flakewatch-horizontal-sombre.svg">
-    <img alt="flakewatch" src="./assets/flakewatch-horizontal-clair.svg" height="56">
-  </picture>
+  <img alt="Flakewatch" src="./assets/flakewatch-horizontal-clair.svg#gh-light-mode-only" height="56">
+  <img alt="Flakewatch" src="./assets/flakewatch-horizontal-sombre.svg#gh-dark-mode-only" height="56">
 </p>
 
 <h3 align="center">Know <em>why</em> your Playwright tests flake, with evidence.</h3>
